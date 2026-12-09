@@ -205,7 +205,7 @@ For high-concurrency scenarios requiring many simultaneous requests to the same 
    ```
 4. Build and run the project within the `build` directory.
 
-[DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) is fetched from GitHub by CMake's `FetchContent` when CMake configures, at the release tag set by `DMQ_GIT_TAG` in `CMakeLists.txt` (currently `v3.1.0`), and the code links the `DelegateMQ::DelegateMQ` target. Options:
+[DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) is fetched from GitHub by CMake's `FetchContent` when CMake configures, at the release tag set by `DMQ_GIT_TAG` in `CMakeLists.txt` (currently `v4.0.0`), and the code links the `DelegateMQ::DelegateMQ` target. Options:
 
 * Another release: `cmake -B build . -DDMQ_GIT_TAG=<tag>`
 * A local DelegateMQ checkout instead of GitHub: `-DFETCHCONTENT_SOURCE_DIR_DELEGATEMQ=<path>`
@@ -216,7 +216,7 @@ For high-concurrency scenarios requiring many simultaneous requests to the same 
 The DelegateMQ library provides delegates and delegate containers. The example below creates a delegate targeting `MyFunc()`. The only difference between a synchronous and asynchronous call is the addition of a thread argument. See the [DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) repository for full details.
 
 ```cpp
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 
 using namespace dmq;
 

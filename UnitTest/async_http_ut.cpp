@@ -5,7 +5,7 @@
 
 #include "async_http_ut.h"
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <cassert>
 

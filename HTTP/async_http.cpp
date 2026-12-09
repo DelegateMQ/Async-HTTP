@@ -4,7 +4,7 @@
 // David Lafreniere, 2026
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <curl/curl.h>
 #include <algorithm>
 #include <any>

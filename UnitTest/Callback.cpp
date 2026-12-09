@@ -1,7 +1,7 @@
 // Unit tests for Async-HTTP (Group 3: Fire-and-Forget Callback API)
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <atomic>
 #include <mutex>

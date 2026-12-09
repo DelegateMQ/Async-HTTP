@@ -12,7 +12,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # Project name and language
-project(Async-HTTP VERSION 1.0.0 LANGUAGES C CXX)
+project(Async-HTTP VERSION 1.1.0 LANGUAGES C CXX)
 
 # Set build options
 set (DMQ_ALLOCATOR "OFF")
@@ -22,7 +22,7 @@ set (DMQ_SERIALIZE "DMQ_SERIALIZE_NONE")
 set (DMQ_TRANSPORT "DMQ_TRANSPORT_NONE")
 
 # DelegateMQ release to build against
-set(DMQ_GIT_TAG "v3.1.0" CACHE STRING "DelegateMQ release tag (or branch) to fetch")
+set(DMQ_GIT_TAG "v4.0.0" CACHE STRING "DelegateMQ release tag (or branch) to fetch")
 
 include(FetchContent)
 FetchContent_Declare(

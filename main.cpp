@@ -10,7 +10,7 @@
 // 4. Fire-and-forget     — Get() returns immediately; response delivered via delegate callback.
 // 5. Future/Async        — Get_future() returns a std::future to interleave main-thread work.
 
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include "async_http.h"
 #include "async_http_ut.h"
 #include <iostream>

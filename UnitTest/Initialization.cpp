@@ -1,7 +1,7 @@
 // Unit tests for Async-HTTP (Group 1: Initialization & Thread Verification)
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 
 using namespace async;
