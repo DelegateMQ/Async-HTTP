@@ -30,7 +30,7 @@
 // shutdown() when done (or let the destructor handle it).
 // ------------------------------------------------------------------------------------------------
 
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <curl/curl.h>
 #include <atomic>
 #include <future>

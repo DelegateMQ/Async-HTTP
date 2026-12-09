@@ -1,7 +1,7 @@
 // Unit tests for Async-HTTP (Group 5: Thread Safety Stress Tests)
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <vector>
 #include <thread>

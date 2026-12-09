@@ -1,7 +1,7 @@
 // Unit tests for Async-HTTP (Group 4: Future API)
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <future>
 #include <chrono>

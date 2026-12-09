@@ -1,7 +1,7 @@
 // Unit tests for Async-HTTP (Group 2: Blocking API — GetWait / PostWait)
 
 #include "async_http.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <string>
 
